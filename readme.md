@@ -80,9 +80,9 @@ The server will start on `http://localhost:3000`
 curl -X POST http://localhost:3000/users \
   -H "Content-Type: application/json" \
   -d '{
-    "firstName": "John",
-    "lastName": "Doe",
-    "email": "john.doe@example.com"
+    "firstName": "brian",
+    "lastName": "gitonga",
+    "email": "briangitongamwiti@gmail.com"
   }'
 ```
 
@@ -168,4 +168,4 @@ The API includes comprehensive error handling:
 
 ## 📄 License
 
-This project is licensed under the ISC License. for info email me on briangitongamwiti@gmail.com
+You are not allowed to distribute, clone or modify this source code with out approval of the repo owner. For more info email me on briangitongamwiti@gmail.com
